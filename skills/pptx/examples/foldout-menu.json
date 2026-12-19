@@ -1,0 +1,51 @@
+{
+  "title": "A foldout menu for small tables",
+  "style": "studio",
+  "slides": [
+    {
+      "layout": "poster", "bg": "ink",
+      "label": "Proposal for the café team",
+      "title": "A foldout\nmenu for\nsmall tables",
+      "body": "Can guests read the menu without moving their cups?",
+      "visual": "fold",
+      "notes": "Bring a paper sample to the meeting. Set it on the table beside a cup and a plate. Show how to open one panel at a time."
+    },
+    {
+      "layout": "canvas",
+      "items": [
+        {"type": "text", "box": [43, 28, 875, 90], "size": 49, "font": "bold", "text": "One category per panel"},
+        {"type": "path", "points": [[45, 157], [190, 184], [190, 388], [45, 361]], "fill": "ink"},
+        {"type": "path", "points": [[190, 184], [335, 157], [335, 361], [190, 388]], "fill": "accent"},
+        {"type": "path", "points": [[335, 157], [480, 184], [480, 388], [335, 361]], "fill": "96BF43"},
+        {"type": "path", "points": [[480, 184], [625, 157], [625, 361], [480, 388]], "fill": "accent"},
+        {"type": "path", "points": [[625, 157], [770, 184], [770, 388], [625, 361]], "fill": "96BF43"},
+        {"type": "path", "points": [[770, 184], [915, 157], [915, 361], [770, 388]], "fill": "ink"},
+        {"type": "text", "box": [51, 234, 133, 70], "font": "bold", "size": 18, "align": "center", "text": "Cover", "color": "paper", "on": "ink"},
+        {"type": "text", "box": [196, 234, 133, 70], "font": "bold", "size": 22, "align": "center", "text": "Coffee", "on": "accent"},
+        {"type": "text", "box": [341, 234, 133, 70], "font": "bold", "size": 22, "align": "center", "text": "Tea", "on": "96BF43"},
+        {"type": "text", "box": [486, 234, 133, 70], "font": "bold", "size": 22, "align": "center", "text": "Snacks", "on": "accent"},
+        {"type": "text", "box": [631, 234, 133, 70], "font": "bold", "size": 22, "align": "center", "text": "Combos", "on": "96BF43"},
+        {"type": "text", "box": [776, 234, 133, 70], "font": "bold", "size": 18, "align": "center", "text": "How to order", "color": "paper", "on": "ink"},
+        {"type": "text", "box": [45, 421, 852, 80], "size": 21, "text": "Guests can open just the section they want. Put prices beside each item so guests can check the cost without turning the menu over."}
+      ],
+      "notes": "This is a proposed panel order. Match the categories to the café’s menu before printing. The dark panels form the outer covers when folded."
+    },
+    {
+      "layout": "rows",
+      "title": "Watch a\nguest order.",
+      "body": "Ask a teammate to play the guest. Let them open the menu without any hints.",
+      "rows": [
+        ["Table space", "Do they have to move their cup to open the menu?"],
+        ["Prices", "Can they find the price of a coffee with just one panel open?"],
+        ["Folds", "How easily can they fold the menu back up after ordering?"]
+      ],
+      "notes": "Note when your teammate pauses, changes their grip, or asks for help. Wait until they finish ordering to ask why."
+    },
+    {
+      "layout": "statement", "bg": "accent",
+      "title": "Approve one\ntest print.",
+      "body": "Try the size and panel order on our smallest table before we print menus for the whole café.",
+      "notes": "Ask one person to run the table test. Review any problems they find before deciding how many menus to print."
+    }
+  ]
+}

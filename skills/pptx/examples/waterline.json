@@ -1,0 +1,43 @@
+{
+  "title": "Waterline",
+  "style": "essay",
+  "slides": [
+    {
+      "layout": "panorama",
+      "title": "Waterline",
+      "body": "Sketch a shoreline with a pencil and a single sheet of paper.",
+      "visual": "sea",
+      "notes": "Turn the paper sideways. Leave room to draw the same beach twice. Use the image on screen as a starting point."
+    },
+    {
+      "layout": "metric", "bg": "ink",
+      "value": "2",
+      "unit": "pencil strokes",
+      "title": "Start at the horizon.",
+      "body": "Draw the horizon. Then trace the curve where the water meets the sand. Leave the rest of the page blank.",
+      "source": "Drawing exercise: one stroke for the horizon and one for the shoreline.",
+      "notes": "Give everyone time to try different amounts of pressure on the pencil. Leave any small ripples in the line."
+    },
+    {
+      "layout": "canvas",
+      "items": [
+        {"type": "text", "box": [40, 32, 877, 83], "text": "Move the horizon up.", "font": "serif", "size": 53},
+        {"type": "rect", "box": [44, 163, 396, 227], "fill": "paper", "stroke": "ink", "width": 2.5},
+        {"type": "ellipse", "box": [282, 246, 48, 48], "fill": "accent"},
+        {"type": "path", "points": [[44, 295], [440, 295], [440, 361], [387, 350], [343, 349], [287, 357], [227, 368], [152, 367], [85, 350], [44, 348]], "fill": "ink"},
+        {"type": "rect", "box": [519, 163, 396, 227], "fill": "paper", "stroke": "ink", "width": 2.5},
+        {"type": "ellipse", "box": [757, 170, 48, 48], "fill": "accent"},
+        {"type": "path", "points": [[519, 219], [915, 219], [915, 361], [862, 350], [818, 349], [762, 357], [702, 368], [627, 367], [560, 350], [519, 348]], "fill": "ink"},
+        {"type": "text", "box": [44, 403, 396, 74], "font": "italic", "size": 22, "text": "The sky fills the frame."},
+        {"type": "text", "box": [519, 403, 396, 74], "font": "italic", "size": 22, "text": "The sea looks wider."}
+      ],
+      "notes": "For the second sketch, keep the shoreline in the same place and move the horizon up. Compare how much of each frame belongs to the sky and the sea."
+    },
+    {
+      "layout": "statement", "bg": "accent",
+      "title": "Where does your\neye rest?",
+      "body": "Set the sketches side by side. Point to the first thing that catches your eye.",
+      "notes": "Swap sketches with a neighbor. Ask them to point to the first thing they noticed before you explain your drawing."
+    }
+  ]
+}
